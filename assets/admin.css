@@ -1,0 +1,522 @@
+/* WP Backup & Migrate Admin Styles */
+.wp-backup-migrate-wrap {
+    max-width: 1200px;
+    margin: 20px 0;
+}
+
+.wp-backup-migrate-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.wp-backup-migrate-section {
+    background: #fff;
+    border: 1px solid #ccd0d4;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.wp-backup-migrate-section h2 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #0073aa;
+    color: #23282d;
+    font-size: 18px;
+}
+
+.wp-backup-migrate-section h3 {
+    color: #23282d;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* Backup Options */
+.backup-options {
+    margin-bottom: 20px;
+}
+
+.option-group {
+    margin-bottom: 15px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-left: 4px solid #0073aa;
+    border-radius: 4px;
+}
+
+.option-group label {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.option-group input[type="checkbox"] {
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.option-group strong {
+    color: #23282d;
+    display: block;
+    margin-bottom: 3px;
+}
+
+.option-group .description {
+    color: #666;
+    font-style: italic;
+    font-size: 13px;
+    display: block;
+}
+
+/* Backup Actions */
+.backup-actions, .restore-actions {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.button-hero {
+    padding: 12px 30px !important;
+    font-size: 16px !important;
+    height: auto !important;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+}
+
+.button-hero .dashicons {
+    font-size: 18px;
+    margin-right: 8px;
+    vertical-align: text-top;
+}
+
+.button-primary.button-hero:hover {
+    background: #005a87;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0,115,170,0.3);
+}
+
+/* Progress Bar */
+.backup-progress {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 20px;
+    background: #f1f1f1;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(45deg, #0073aa, #005a87);
+    width: 0%;
+    transition: width 0.3s ease;
+    animation: progressShine 2s infinite;
+}
+
+@keyframes progressShine {
+    0% { background-position: -200px 0; }
+    100% { background-position: 200px 0; }
+}
+
+.progress-text {
+    color: #666;
+    font-style: italic;
+    margin: 0;
+}
+
+/* Upload Area */
+.upload-area {
+    border: 2px dashed #ccd0d4;
+    border-radius: 8px;
+    padding: 40px 20px;
+    text-align: center;
+    background: #fafafa;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.upload-area:hover {
+    border-color: #0073aa;
+    background: #f0f8ff;
+}
+
+.upload-area input[type="file"] {
+    display: none;
+}
+
+.upload-label {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #0073aa;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-size: 14px;
+}
+
+.upload-label:hover {
+    background: #005a87;
+    transform: translateY(-1px);
+}
+
+.upload-label .dashicons {
+    margin-right: 8px;
+    vertical-align: text-top;
+}
+
+.file-info {
+    margin-top: 15px;
+    padding: 10px;
+    background: #e8f5e8;
+    border-left: 4px solid #46b450;
+    border-radius: 4px;
+    color: #23282d;
+}
+
+/* Restore Warning */
+.restore-warning {
+    margin: 20px 0;
+}
+
+.restore-warning .notice {
+    margin: 10px 0;
+}
+
+.confirm-restore {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.confirm-restore input[type="checkbox"] {
+    margin: 0;
+}
+
+/* Existing Backups */
+.backups-list {
+    margin-top: 15px;
+}
+
+.backups-list table {
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.backups-list th,
+.backups-list td {
+    padding: 12px;
+    vertical-align: middle;
+}
+
+.backups-list th {
+    background: #f1f1f1;
+    font-weight: 600;
+    color: #23282d;
+}
+
+.backups-list .button-small {
+    margin-right: 5px;
+    padding: 4px 8px;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.backups-list .button-small .dashicons {
+    font-size: 14px;
+    margin-right: 4px;
+    vertical-align: text-top;
+}
+
+.delete-backup {
+    color: #a00;
+}
+
+.delete-backup:hover {
+    color: #fff;
+    background: #dc3232;
+    border-color: #dc3232;
+}
+
+.no-backups {
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+    font-style: italic;
+}
+
+/* Help Section */
+.help-content {
+    display: grid;
+    gap: 20px;
+}
+
+.help-box {
+    background: #f9f9f9;
+    border: 1px solid #e5e5e5;
+    border-radius: 6px;
+    padding: 15px;
+}
+
+.help-box h4 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #23282d;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.help-box ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+.help-box li {
+    margin-bottom: 5px;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.help-box strong {
+    color: #0073aa;
+}
+
+/* Messages */
+#wp-backup-migrate-messages {
+    position: fixed;
+    top: 32px;
+    right: 20px;
+    z-index: 10000;
+    max-width: 400px;
+}
+
+.wp-backup-message {
+    background: white;
+    border-left: 4px solid #0073aa;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 10px;
+    padding: 15px 20px;
+    border-radius: 4px;
+    position: relative;
+    animation: slideIn 0.3s ease;
+}
+
+.wp-backup-message.success {
+    border-left-color: #46b450;
+}
+
+.wp-backup-message.error {
+    border-left-color: #dc3232;
+}
+
+.wp-backup-message .close-message {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    font-size: 18px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    line-height: 1;
+}
+
+.wp-backup-message .close-message:hover {
+    color: #333;
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .wp-backup-migrate-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .wp-backup-migrate-section {
+        padding: 15px;
+    }
+    
+    .option-group {
+        padding: 10px;
+    }
+    
+    .upload-area {
+        padding: 20px 15px;
+    }
+    
+    .button-hero {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .backups-list {
+        overflow-x: auto;
+    }
+    
+    .backups-list table {
+        min-width: 600px;
+    }
+    
+    #wp-backup-migrate-messages {
+        right: 10px;
+        left: 10px;
+        max-width: none;
+    }
+}
+
+/* Loading States */
+.loading .button-hero {
+    opacity: 0.6;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+.loading .progress-fill {
+    width: 100% !important;
+    animation: progressPulse 1.5s infinite;
+}
+
+@keyframes progressPulse {
+    0%, 100% { opacity: 0.8; }
+    50% { opacity: 1; }
+}
+
+/* Accessibility */
+.option-group:focus-within {
+    outline: 2px solid #005a87;
+    outline-offset: 2px;
+}
+
+.upload-label:focus {
+    outline: 2px solid #005a87;
+    outline-offset: 2px;
+}
+
+.button:focus {
+    box-shadow: 0 0 0 2px #0073aa;
+    outline: 2px solid transparent;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+    .option-group {
+        border-left-width: 6px;
+    }
+    
+    .wp-backup-migrate-section {
+        border-width: 2px;
+    }
+    
+    .upload-area {
+        border-width: 3px;
+    }
+}
+
+/* WordPress Light Colors - Force Light Theme */
+@media (prefers-color-scheme: dark) {
+    .wp-backup-migrate-section {
+        background: #fff !important;
+        border: 1px solid #c3c4c7 !important;
+        color: #1d2327 !important;
+    }
+    
+    .wp-backup-migrate-section h2,
+    .wp-backup-migrate-section h3 {
+        color: #1d2327 !important;
+    }
+    
+    .option-group {
+        background: #f6f7f7 !important;
+        color: #1d2327 !important;
+    }
+    
+    .option-group strong {
+        color: #1d2327 !important;
+    }
+    
+    .option-group .description {
+        color: #646970 !important;
+    }
+    
+    .help-box {
+        background: #f6f7f7 !important;
+        border: 1px solid #c3c4c7 !important;
+        color: #1d2327 !important;
+    }
+    
+    .help-box h4 {
+        color: #1d2327 !important;
+    }
+    
+    .upload-area {
+        background: #f6f7f7 !important;
+        border: 2px dashed #8c8f94 !important;
+        color: #1d2327 !important;
+    }
+    
+    .upload-area:hover {
+        background: #f0f6fc !important;
+        border-color: #0073aa !important;
+    }
+    
+    .no-backups {
+        color: #646970 !important;
+    }
+    
+    .backups-list th {
+        background: #f6f7f7 !important;
+        color: #1d2327 !important;
+    }
+    
+    .backups-list td {
+        background: #fff !important;
+        color: #1d2327 !important;
+    }
+    
+    .progress-text {
+        color: #646970 !important;
+    }
+    
+    .file-info {
+        background: #e8f5e8 !important;
+        color: #1d2327 !important;
+    }
+    
+    .wp-backup-message {
+        background: #fff !important;
+        color: #1d2327 !important;
+    }
+    
+    .wp-backup-message .close-message {
+        color: #646970 !important;
+    }
+    
+    .wp-backup-message .close-message:hover {
+        color: #1d2327 !important;
+    }
+}
